@@ -1,0 +1,142 @@
+[
+  {
+    "id": "BETA3-01",
+    "programId": "TACR-BETA3",
+    "appliesWhen": null,
+    "type": "openAccess",
+    "required": true,
+    "mandatory": true,
+    "validFrom": "2023-01-01",
+    "validTo": "2031-12-31",
+    "verifiedOn": "2026-12-09",
+    "source": {
+      "document": "Program BETA3 (TA ČR), platné znění od 2025-11-06",
+      "url": "https://tacr.gov.cz/wp-content/uploads/documents/2025/11/27/1764252498_Program%20ve%C5%99ejn%C3%BDch%20zak%C3%A1zek%20v%20aplikovan%C3%A9m%20v%C3%BDzkumu%20a%20inovac%C3%ADch%20pro%20pot%C5%99eby%20st%C3%A1tn%C3%AD%20spr%C3%A1vy%20BETA3%20%E2%80%93%20s%20%C3%BA%C4%8Dinnost%C3%AD%20od%20%2020251106.pdf",
+      "clause": "kapitola 13, strana 10, odstavec 3"
+    },
+    "note": "Licence ani embargo program nespecifikuje."
+  },
+  {
+    "id": "HORIZON-EUROPE-01",
+    "programId": "HORIZON-EUROPE",
+    "appliesWhen": null,
+    "type": "embargo",
+    "operator": "<=",
+    "value": 0,
+    "unit": "months",
+    "mandatory": true,
+    "validFrom": null,
+    "validTo": null,
+    "verifiedOn": null,
+    "source": {
+      "document": "UGent Research tips (sekundární zdroj, nutno ověřit v Model Grant Agreement)",
+      "url": "https://onderzoektips.ugent.be/en/tips/00001975/#",
+      "clause": "Open Access Requirements"
+    },
+    "note": "KONCEPT: sekundární zdroj."
+  },
+  {
+    "id": "HORIZON-EUROPE-02",
+    "programId": "HORIZON-EUROPE",
+    "appliesWhen": null,
+    "type": "license",
+    "allowed": ["CC BY"],
+    "mandatory": true,
+    "validFrom": null,
+    "validTo": null,
+    "verifiedOn": null,
+    "source": {
+      "document": "UGent Research tips (sekundární zdroj, nutno ověřit v Model Grant Agreement)",
+      "url": "https://onderzoektips.ugent.be/en/tips/00001975/#",
+      "clause": "Open Access Requirements"
+    },
+    "note": "KONCEPT: sekundární zdroj."
+  },
+  {
+    "id": "HORIZON-EUROPE-03",
+    "programId": "HORIZON-EUROPE",
+    "appliesWhen": { "resultType": "monograph" },
+    "type": "license",
+    "allowed": ["CC BY", "CC BY-NC", "CC BY-ND"],
+    "mandatory": true,
+    "validFrom": null,
+    "validTo": null,
+    "verifiedOn": null,
+    "source": {
+      "document": "UGent Research tips (sekundární zdroj, nutno ověřit v Model Grant Agreement)",
+      "url": "https://onderzoektips.ugent.be/en/tips/00001975/#",
+      "clause": "Open Access Requirements"
+    },
+    "note": "Týká se monografií a dlouhých textů, pro prototyp (vědecký článek) se nepoužije."
+  },
+  {
+    "id": "OPJAK-01",
+    "programId": "OPJAK",
+    "appliesWhen": null,
+    "type": "openAccess",
+    "required": true,
+    "mandatory": true,
+    "validFrom": "2026-11-27",
+    "validTo": null,
+    "verifiedOn": "2026-12-10",
+    "source": {
+      "document": "Příručka postupů otevřené vědy (OP JAK)",
+      "url": "https://opjak.cz/prirucka-postupu-otevrene-vedy/",
+      "clause": "PDF příručka, kapitola 3.2, strana 19 (doplnit přesné místo)"
+    },
+    "note": "Povinné pro výsledky druhu J (article, review, letter). Pro články s korespondenčním autorem afiliovaným jen k zahraniční instituci je OA pouze doporučen; prototyp to nerozlišuje."
+  },
+  {
+    "id": "OPJAK-02",
+    "programId": "OPJAK",
+    "appliesWhen": null,
+    "type": "embargo",
+    "operator": "<=",
+    "value": 0,
+    "unit": "months",
+    "mandatory": true,
+    "validFrom": "2026-11-27",
+    "validTo": null,
+    "verifiedOn": "2026-12-10",
+    "source": {
+      "document": "Příručka postupů otevřené vědy (OP JAK)",
+      "url": "https://opjak.cz/prirucka-postupu-otevrene-vedy/",
+      "clause": "PDF příručka, kapitola 3.2, strana 19"
+    },
+    "note": "Okamžitý přístup bez embarga. Splnění je možné i uložením do důvěryhodného repozitáře; prototyp to nevyhodnocuje."
+  },
+  {
+    "id": "OPJAK-03",
+    "programId": "OPJAK",
+    "appliesWhen": null,
+    "type": "license",
+    "allowed": ["CC BY"],
+    "mandatory": false,
+    "validFrom": "2026-11-27",
+    "validTo": null,
+    "verifiedOn": "2026-12-10",
+    "source": {
+      "document": "Příručka postupů otevřené vědy (OP JAK)",
+      "url": "https://opjak.cz/prirucka-postupu-otevrene-vedy/",
+      "clause": "PDF příručka, kapitola 3.2, strana 19"
+    },
+    "note": "Restriktivnější licence je přípustná, pokud vydavatel CC BY neumožňuje."
+  },
+  {
+    "id": "GACR-01",
+    "programId": "GACR",
+    "appliesWhen": null,
+    "type": "openAccess",
+    "required": true,
+    "mandatory": false,
+    "validFrom": null,
+    "validTo": null,
+    "verifiedOn": "2026-12-10",
+    "source": {
+      "document": "GA ČR (dokument k otevřené vědě)",
+      "url": "https://gacr.cz/download-attachment/54217.pdf",
+      "clause": "strana 3, odstavec 3"
+    },
+    "note": "Pouze doporučený."
+  }
+]

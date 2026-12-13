@@ -1,0 +1,62 @@
+[
+  {
+    "id": "HE",
+    "name": "Horizon Europe",
+    "type": "mezinárodní program",
+    "note": "poskytovatel/pravidla EU",
+    "programs": [
+      {
+        "id": "HORIZON-EUROPE",
+        "name": "Horizon Europe",
+        "validFrom": null,
+        "validTo": null,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "id": "GACR",
+    "name": "GA ČR",
+    "type": "grantová agentura",
+    "note": "obecná politika OA",
+    "programs": [
+      {
+        "id": "GACR",
+        "name": "GA ČR (obecná pravidla)",
+        "validFrom": null,
+        "validTo": null,
+        "calls": []
+      }
+    ]
+  },
+  {
+    "id": "TACR",
+    "name": "TA ČR",
+    "type": "technologická agentura",
+    "note": "zastřešuje více programů",
+    "programs": [
+      {
+        "id": "TACR-BETA3",
+        "name": "BETA3",
+        "validFrom": "2023-01-01",
+        "validTo": "2031-12-31",
+        "calls": []
+      }
+    ]
+  },
+  {
+    "id": "OPJAK",
+    "name": "OP JAK",
+    "type": "operační program",
+    "note": "jednotlivé výzvy mají vlastní pravidla",
+    "programs": [
+      {
+        "id": "OPJAK",
+        "name": "OP JAK",
+        "validFrom": "2026-11-27",
+        "validTo": null,
+        "calls": []
+      }
+    ]
+  }
+]

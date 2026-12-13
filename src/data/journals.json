@@ -1,0 +1,47 @@
+[
+  {
+    "id": "j-gold",
+    "name": "DEMO Journal Gold",
+    "openAccess": true,
+    "routes": ["gold"],
+    "licenses": ["CC BY", "CC BY-NC"],
+    "embargoMonths": { "gold": 0 },
+    "indexedIn": ["Scopus", "WoS"]
+  },
+  {
+    "id": "j-hybrid",
+    "name": "DEMO Journal Hybrid",
+    "openAccess": true,
+    "routes": ["gold", "green"],
+    "licenses": ["CC BY", "CC BY-NC-ND"],
+    "embargoMonths": { "gold": 0, "green": 12 },
+    "indexedIn": ["Scopus"]
+  },
+  {
+    "id": "j-green",
+    "name": "DEMO Journal Green",
+    "openAccess": true,
+    "routes": ["green"],
+    "licenses": ["CC BY-NC-ND"],
+    "embargoMonths": { "green": 30 },
+    "indexedIn": ["WoS"]
+  },
+  {
+    "id": "j-closed",
+    "name": "DEMO Journal Closed",
+    "openAccess": false,
+    "routes": [],
+    "licenses": [],
+    "embargoMonths": {},
+    "indexedIn": ["Scopus"]
+  },
+  {
+    "id": "j-unknown",
+    "name": "DEMO Journal Unknown",
+    "openAccess": true,
+    "routes": null,
+    "licenses": null,
+    "embargoMonths": null,
+    "indexedIn": null
+  }
+]
